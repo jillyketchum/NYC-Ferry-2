@@ -1,0 +1,4 @@
+test,spearman_rho,p_value,n
+All windows (level),0.2818,0.0,1148
+"All windows, no hyperinflation",0.2747,0.0,1133
+Within-country change,0.1132,0.0439,317
