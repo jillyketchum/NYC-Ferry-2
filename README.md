@@ -1,25 +1,28 @@
-Project Title
+# IS 477 NYC-Ferry-2: Exploring the Relationship Between Global Food Prices and Global Food Insecurity
 
-Project Description
+## Contributors
+- Jillian Ketchum
+- Shubhayon Mallik
+- Ella Ng
+- Christine Wong
 
-Objectives/Research Question
+## Summary
 
-Dataset/Data Sources
+## Data Profile
 
-Repository Structure
+## Data Quality
 
-Technologies
+## Data Cleaning
 
-Installation and Setup
+## Findings
 
-Data Acquisition
+## Future Work
 
-Running the Analysis
+## Challenges
 
-Methodology
+## Reproducing
 
-Results
-
-Limitations
-
-Contributors & References
+## References
+### Data Sources
+### Data Licenses
+### Third-Party Software
