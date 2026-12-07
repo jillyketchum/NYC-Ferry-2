@@ -7,6 +7,12 @@
 - Christine Wong
 
 ## Summary
+Access to nutritious and affordable food is an essential part of health and well-being for humans. However, food insecurity continues to be a significant global challenge. There are many factors that contribute to food insecurity, including access, the cost of living, poverty, and more. Being food insecure may be linked to a decline in physical and mental health and well-being, which impacts other areas of life, such as school or work. 
+
+The relationship between food prices and food insecurity is important to examine because changes in the affordability of food may affect populations differently across various countries and economic circumstances. Understanding these patterns can help provide insight into the economic factors that are associated with food insecurity. It can also help highlight geographical and temporal differences in food accessibility worldwide.
+
+The goal of our project is to analyze whether global food prices relate to food insecurity rates. Therefore, our main focus is answering one question: How are global food insecurity rates correlated to food price inflation? To do this, we will use three datasets from the World Bank’s Data360 site: food price inflation, the food consumer price index, and the number of people who are moderately or severely food insecure. Together, these datasets allow us to understand whether countries with sharper or more sustained food price increases saw larger rises in food insecurity. 
+
 
 ## Data Profile
 
