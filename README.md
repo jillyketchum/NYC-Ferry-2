@@ -144,11 +144,11 @@ Since one variable can be derived from the other, only one of the price data set
 
 ## References
 ### Data Sources
-Food and Agriculture Organization of the United Nations. (n.d.). *Food price inflation (FAO_CP_23014).* World Bank Data360. https://data360.worldbank.org/en/indicator/FAO_CP_23014
+FAO. 2026. *Food Price Inflation.* Accessed on 22 October 2026. https://data360.worldbank.org/en/indicator/FAO_CP_23014. License: CC BY-NC-SA 3.0 IGO.
 
-Food and Agriculture Organization of the United Nations. (n.d.). *Moderately or severely food insecure people (FAO_FS_210081).* World Bank Data360. https://data360.worldbank.org/en/indicator/FAO_FS_210081
+FAO. 2026. *Moderately or severely food insecure people (million) (3-year average).* Accessed on 22 October 2026. https://data360.worldbank.org/en/indicator/FAO_FS_210081. License: CC BY-NA-SA 3.0 IGO.
 
-Food and Agriculture Organization of the United Nations. (n.d.). *Consumer prices, food indices (FAO_CP_23013).* World Bank Data360. https://data360.worldbank.org/en/indicator/FAO_CP_23013
+FAO. 2026. *Consumer Prices, Food Indices.* Accessed on 22 October 2026. https://data360.worldbank.org/en/indicator/FAO_CP_23013. License: CC BY-NC-SA 3.0 IGO.
 
 ### Data Licenses
 ### Third-Party Software
