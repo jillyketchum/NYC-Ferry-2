@@ -125,12 +125,12 @@ All missing data in price data is from Nicaragua. Each missing value is labelled
 
 ### Completeness: 
 
-Price data contains data for 204 regions, and is almost complete with only 12 missing data points in Syria, and 2 in Madagascar. Only 4 data sets end early: DR Congo, Venezuela (Oct 2024), Yemen, and British Virgin Islands. The food insecurity data is very incomplete. It contains data for 136 countries, but is very unbalanced. Only 93 countries had values in the first time window (2014-16), increasing to approximately 132 in 2022/23. Due to many missing data points, several countries with the highest food insecurity are completely missing (India, China, Sudan, Somalia, Syria, Iraq, Venezuela). Therefore any correlation found only applies to the countries that the FAO are reporting on, not globally. Within this data, 3 entries exist for each country and window: total, male and female. Therefore, 2/3 of data is redundant, and only total data (SEX = _T) should be taken.
+Price data contains data for 204 regions, and is almost complete with only 12 missing data points in Syria, and 2 in Madagascar. Only 4 data sets end early: DR Congo, Venezuela (Oct 2024), Yemen, and British Virgin Islands. The food insecurity data is very incomplete. It contains data for 136 countries, but is very unbalanced. Only 93 countries had values in the first time window (2014-16), increasing to approximately 132 in 2022/23. Due to many missing data points, several countries with the highest food insecurity are completely missing (India, China, Sudan, Somalia, Syria, Iraq, Venezuela). Therefore, any correlation found only applies to the countries that the FAO are reporting on, not globally. Within this data, 3 entries exist for each country and window: total, male and female. Therefore, 2/3 of the data is redundant, and only total data (SEX = _T) should be taken.
 
 
 ### Timeliness:
 
-The price data is recent. 199/204 regions in price data go up to March 2026. The food insecurity data however ends in 2023/25. Since it is an average over 3 years, this means that we effectively only have 10 time windows. This is limiting in our analysis. As the windows overlap, consecutive values for a given country will have 2 out of 3 years in common. Therefore, the data points are not independent. Much of the monthly price data is not used in this analysis. In 2026, there is no corresponding food insecurity data.
+The price data is recent. 199/204 regions in the price data go up to March 2026. The food insecurity data, however, ends in 2023/25. Since it is an average over 3 years, this means that we effectively only have 10 time windows. This is limiting in our analysis. As the windows overlap, consecutive values for a given country will have 2 out of 3 years in common. Therefore, the data points are not independent. Much of the monthly price data is not used in this analysis. In 2026, there is no corresponding food insecurity data.
 
 
 ### Consistency: 
@@ -139,6 +139,12 @@ Since one variable can be derived from the other, only one of the price data set
 
 
 ## Data Cleaning
+### Dataset Name: Food Price Inflation
+
+### Dataset Name: Moderately or severely food insecure people (million) (3-year average)
+
+### Dataset Name: Consumer Prices, Food Indices (2015 = 100)
+
 
 ## Findings
 
@@ -147,6 +153,10 @@ Since one variable can be derived from the other, only one of the price data set
 ## Challenges
 
 ## Reproducing
+Follow the following steps to reproduce the analysis from raw data to the final figures. 
+
+1. Check the Python version. This project requires ________
+2. Clone the repository ____________ 
 
 ## References
 ### Data Sources
