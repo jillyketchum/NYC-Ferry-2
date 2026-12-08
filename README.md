@@ -155,8 +155,64 @@ Since one variable can be derived from the other, only one of the price data set
 ## Reproducing
 Follow the following steps to reproduce the analysis from raw data to the final figures. 
 
-1. Check the Python version. This project requires ________
-2. Clone the repository ____________ 
+This section lists the steps needed to reproduce the results for our research project to answer the question, How are global food insecurity rates correlated to food price inflation? Follow the steps in order (the whole pipeline should take around 2-3 minutes).
+### 1. Check Python Version
+The notebooks on this version were ran on Python 3.9 or higher. If your version is older than 3.9 please update it first before moving on to the next step. 
+
+### 2. Clone the Repository
+In your terminal run this to clone:
+```
+git clone https://github.com/jillyketchum/NYC-Ferry-2.git
+```
+
+### 3. Set Up the Environment
+In your terminal run this to set up the environment:
+```
+python3.9 -m venv .venv
+
+# Mac/Linux
+source .venv/bin/activate          
+
+# Windows: 
+.venv\Scripts\activate
+```
+
+### 4. Install required packages:
+Install all the required packages mentioned in requirements.txt by running the following:
+```
+python -m pip install -r requirements.txt
+```
+
+### 5. Obtaining Data: (Optional!)
+Data will be obtained through an API by running the run_all.py file mentioned in the next step. However, if you want to manually retrieve the data, they can be downloaded from these links: 
+
+- Food Price Inflation: https://data360files.worldbank.org/data360-data/data/FAO_CP/FAO_CP_23014.csv 
+
+- Moderately or severely food insecure people (million) (3-year average): https://data360files.worldbank.org/data360-data/data/FAO_FS/FAO_FS_210081.csv 
+
+- Consumer Prices, Food Indices (2015 = 100): https://data360files.worldbank.org/data360-data/data/FAO_CP/FAO_CP_23013.csv 
+
+### 6. Run the Run all file
+To run through the notebooks, run the run_all.py file
+
+### 7. Check your result
+After successfully running the pipeline these files will be created:
+- 1_collect_data.ipynb
+  - food price inflation dataset: data/raw/FAO_CP_23014.csv 
+  - food CPI dataset: data/raw/FAO_CP_23013.csv
+  - food insecurity dataset: data/raw/FAO_FS_210081.csv 
+  - data/raw/checksums.sha256
+- 2_assess_quality.ipynb 
+  - None (Printed outputs only)
+- 3_join_datasets.ipynb
+  - data/processed/merged_data.csv
+- 4_clean_data.ipynb 
+  - data/processed/cleaned_data.csv
+- 5_analysis.ipynb 
+  - results/correlation_results.csv
+  - results/change_by_inflation_group.csv
+  - results/inflation_vs_food_insecurity_change.png
+
 
 ## References
 ### Data Sources
