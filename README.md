@@ -1,4 +1,4 @@
-# IS 477 NYC-Ferry-2: Exploring the Relationship Between Global Food Prices and Global Food Insecurity
+# IS 477 NYC-Ferry-2: Exploring the Relationship Between Food Price Inflation and Food Insecurity Across Countries
 
 ## Contributors
 - Jillian Ketchum
@@ -11,7 +11,7 @@ Access to nutritious and affordable food is an essential part of health and well
 
 The relationship between food prices and food insecurity is important to examine because changes in the affordability of food may affect populations differently across various countries and economic circumstances. Understanding these patterns can help provide insight into the economic factors that are associated with food insecurity. It can also help highlight geographical and temporal differences in food accessibility worldwide.
 
-The goal of our project is to analyze whether global food prices relate to food insecurity rates. Therefore, our main focus is answering one question: How are global food insecurity rates correlated to food price inflation? To do this, we will use three datasets from the World Bank’s Data360 site: food price inflation, the food consumer price index, and the number of people who are moderately or severely food insecure. Together, these datasets allow us to understand whether countries with sharper or more sustained food price increases saw larger rises in food insecurity. 
+The goal of our project is to analyze whether global food prices relate to food insecurity rates. Therefore, our main focus is answering one question: How is global food insecurity correlated to food price inflation? To do this, we will use three datasets from the World Bank’s Data360 site: food price inflation, the food consumer price index, and the number of people who are moderately or severely food insecure. Together, these datasets allow us to understand whether countries with sharper or more sustained food price increases saw larger rises in food insecurity. 
 
 
 ## Data Profile
@@ -152,8 +152,30 @@ Accuracy: To account for any extreme values in the food inflation data, a Boolea
 Finally, validation checks were performed to make sure that there were not any duplicate combinations of `country_code` and `window_end_year` and that both of the primary variables contained no missing values. The observations were then sorted by country code and year, and exported as [cleaned_data.csv](data/processed/cleaned_data.csv).
 
 
-
 ## Findings
+Changes in food insecurity were compared across four food inflation categories. The median percentage increase in food insecurity was 3.4% for periods with inflation below 5%, 7.6% for inflation between 5 and 10%, 11.3% for inflation between 10 and 20%, and 8.7% for inflation above 20%. These results show a general increase in food insecurity changes as inflation rates rise. However, the highest inflation category did not have the largest median increase, and did have the smallest number of observations for a category. This suggests that the relationship between food inflation and changes in food insecurity may not be consistent at all inflation levels. 
+
+**Correlation Results Table**  
+In order to investigate the relationship between global food insecurity and food price inflation, Spearman’s rank correlation was used to measure the association between global food insecurity and food price inflation. The overall analysis included 1,148 observations across 134 countries. A weak positive correlation exists between three-year average food price inflation and the number of food-insecure people (ρ = 0.282, p < 0.001). This suggests that countries and time periods with higher food price inflation generally also experience higher levels of food insecurity.  
+
+Extreme inflation values were defined as any inflation observation greater than 100%. To determine whether hyperinflation values influenced the relationship, they were excluded in our second analysis. The resulting correlation ended up being similar (ρ = 0.274, p < 0.001), which indicates that extreme inflation observations did not substantially influence the overall relationship.  
+
+A third analysis examined changes in food insecurity within individual countries over consecutive three-year periods. This analysis included 317 observations and found a weak positive correlation between food inflation and the percent change in food insecurity (ρ = 0.113, p = 0.044). Although statistically significant, this relationship was weaker than the overall correlation.  
+
+| Analysis | Spearman's ρ | p-value | n |
+|:---|---:|---:|---:|
+| Overall (all windows) | 0.2818 | <0.001 | 1,148 |
+| Excluding hyperinflation | 0.2747 | <0.001 | 1,133 |
+| Within-country change | 0.1132 | 0.0439 | 317 |
+
+**Scatterplot Visualization**  
+The scatterplot illustrates the within-country relationship between food inflation and changes in food insecurity. Red points on the graph represent hyperinflation observations and blue points represent the rest of the observations from the clean data. Most of the observations are concentrated below 25% food price inflation, with a considerable variation in changes in food insecurity. Even at similar inflation levels, some observations experienced more food insecurity while others experienced a decrease in food insecurity levels. Looking at the zero-percent reference line, since there are observations both above and below the line, this demonstrates that higher food inflation did not consistently correspond with increases in food insecurity.  
+
+![Scatterplot Visualization](results/inflation_vs_food_insecurity_change.png)
+
+**Overall Findings**  
+Overall, our findings indicate that there is a positive relationship between food price inflation and food insecurity, but with a relatively weak relationship. While higher inflation is generally associated with higher levels of food insecurity, the relationship is weaker when examining changes within individual countries over time. The results suggest that food inflation is one of the factors associated with food insecurity, along with other economic, country-specific, and individual conditions that may contribute to changes in food insecurity.
+
 
 ## Future Work
 
@@ -231,7 +253,6 @@ After successfully running the pipeline these files will be created:
   - [results/inflation_vs_food_insecurity_change.png](results/inflation_vs_food_insecurity_change.png)
 
 
-
 ## References
 ### Data Sources
 FAO. 2026. *Food Price Inflation.* Accessed on 22 October 2026. https://data360.worldbank.org/en/indicator/FAO_CP_23014. License: CC BY-NC-SA 3.0 IGO.
@@ -243,6 +264,3 @@ FAO. 2026. *Consumer Prices, Food Indices.* Accessed on 22 October 2026. https:/
 ### Data Licenses
 
 License for all 3 Datasets: CC BY-NC-SA 3.0
-
-
-### Third-Party Software
