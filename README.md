@@ -167,4 +167,8 @@ FAO. 2026. *Moderately or severely food insecure people (million) (3-year averag
 FAO. 2026. *Consumer Prices, Food Indices.* Accessed on 22 October 2026. https://data360.worldbank.org/en/indicator/FAO_CP_23013. License: CC BY-NC-SA 3.0 IGO.
 
 ### Data Licenses
+
+License for all 3 Datasets: CC BY-NC-SA 3.0
+
+
 ### Third-Party Software
