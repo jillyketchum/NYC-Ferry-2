@@ -139,11 +139,18 @@ Since one variable can be derived from the other, only one of the price data set
 
 
 ## Data Cleaning
-### Dataset Name: Food Price Inflation
+Data cleaning was performed using Python, and the Pandas and NumPy libraries specifically. The merged dataset initially had 5,460 observations. We cleaned the datasets with data completeness, timeliness, consistency, and accuracy factors identified in our data quality assessment. 
 
-### Dataset Name: Moderately or severely food insecure people (million) (3-year average)
+Completeness: The merged dataset contained many rows that did not contain information about both food insecurity and inflation. Because our research question asks about the relationship between global food insecurity rates and food inflation, rows with missing values in either `annual_food_insecurity` or `annual_food_inflation_3yr` were removed using Pandas’ dropna() function. This approach ensured that our analysis would include only the observations with reported values rather than imputing missing values. As a result of this step, the dataset was reduced to 1,148 observations, which correspond to 134 unique countries.
 
-### Dataset Name: Consumer Prices, Food Indices (2015 = 100)
+Timeliness: The observations from the year 2026 were removed, since the year is not yet complete. By removing data from a partial year, we ensured greater comparability across the years. This step kept the observations at 1,148 because no 2026 observations remained in the dataset after filtering for completeness.
+
+Consistency: The food consumer price index (CPI) column, `annual_consumer_price_3yr` was removed because the food inflation variable was already calculated using this information. Keeping both of the variables is unnecessary for analysis because it is redundant information. We also standardized the column names and renamed them to make the dataset easier to interpret for analysis. For example, `REF_AREA` became `country_code`, `year` became `window_end_year`, `annual_food_inflation_3yr` was renamed `food_inflation_3yr_pct`, and `annual_food_insecurity` was renamed `food_insecure_millions`. The names of each country were added by matching country codes with the country labels found in the original FAO food insecurity dataset. Lastly, a Boolean variable named non_overlapping_window was created in order to identify observations ending in 2016, 2019, 2022, or 2025.  
+
+Accuracy: To account for any extreme values in the food inflation data, a Boolean variable named hyperinflation was created to identify the observations that had food inflation greater than 100%. There were 15 observations that fell into this category across Zimbabwe (ZWE), Lebanon (LBN), Argentina (ARG), and South Sudan (SSD). This allowed for us to examine them separately instead of removing them completely from the dataset. Additionally, log_food_inflation was added using the natural logarithm of one plus the inflation rate, then divided by 100. This provides another representation of inflation with less of an influence of extreme values. 
+
+Finally, validation checks were performed to make sure that there were not any duplicate combinations of `country_code` and `window_end_year` and that both of the primary variables contained no missing values. The observations were then sorted by country code and year, and exported as [cleaned_data.csv](data/processed/cleaned_data.csv).
+
 
 
 ## Findings
