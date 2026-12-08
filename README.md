@@ -207,18 +207,18 @@ To run through the notebooks, run the [run_all.py](run_all.py) file
 
 ### 7. Check your result
 After successfully running the pipeline these files will be created:
-- 1_collect_data.ipynb
+- [1_collect_data.ipynb](1_collect_data.ipynb)
   - food price inflation dataset: [data/raw/FAO_CP_23014.csv]( data/raw/FAO_CP_23014.csv)
   - food CPI dataset: [data/raw/FAO_CP_23013.csv](data/raw/FAO_CP_23013.csv)
   - food insecurity dataset: [data/raw/FAO_FS_210081.csv](data/raw/FAO_FS_210081.csv) 
   - [data/raw/checksums.sha256](data/raw/checksums.sha256)
-- 2_assess_quality.ipynb 
+- [2_assess_quality.ipynb](2_assess_quality.ipynb)
   - None (Printed outputs only)
-- 3_join_datasets.ipynb
+- [3_join_datasets.ipynb](3_join_datasets.ipynb)
   - [data/processed/merged_data.csv](data/processed/merged_data.csv)
-- 4_clean_data.ipynb 
+- [4_clean_data.ipynb](4_clean_data.ipynb) 
   - [data/processed/cleaned_data.csv](data/processed/cleaned_data.csv)
-- 5_analysis.ipynb 
+- [5_analysis.ipynb](5_analysis.ipynb) 
   - [results/correlation_results.csv](results/correlation_results.csv)
   - [results/change_by_inflation_group.csv](results/change_by_inflation_group.csv)
   - [results/inflation_vs_food_insecurity_change.png](results/inflation_vs_food_insecurity_change.png)
